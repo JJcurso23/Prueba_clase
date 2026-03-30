@@ -1,1 +1,1 @@
-'namespace App {class Confing { public string Env ="produccion";}}' 
+'namespace App { class Config {public string Env= "desarrollo";}}' 
